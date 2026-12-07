@@ -1,0 +1,40 @@
+MONTHLY EXPENSE REPORT
+========================
+Valid expense rows: 44
+Skipped rows: 3
+
+MONTHLY TOTALS
+--------------
+2026-01: 1630.04
+2026-02: 1701.60
+2026-03: 2032.69
+
+SPENDING BY CATEGORY
+--------------------
+Housing: 2850.00
+Groceries: 687.45
+Shopping: 670.48
+Dining: 368.45
+Utilities: 269.95
+Travel: 180.00
+Health: 155.75
+Transport: 138.25
+Entertainment: 44.00
+
+TOP 3 EXPENSES PER MONTH
+------------------------
+
+2026-01:
+  2026-01-02 | Housing | 950.00 | Monthly rent
+  2026-01-22 | Shopping | 120.00 | Shoes
+  2026-01-10 | Shopping | 89.99 | Household items
+
+2026-02:
+  2026-02-01 | Housing | 950.00 | Monthly rent
+  2026-02-10 | Shopping | 145.50 | Backpack
+  2026-02-03 | Groceries | 82.30 | Weekly groceries
+
+2026-03:
+  2026-03-01 | Housing | 950.00 | Monthly rent
+  2026-03-10 | Shopping | 210.00 | Desk chair
+  2026-03-28 | Travel | 180.00 | Weekend train
